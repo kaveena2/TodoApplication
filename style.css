@@ -155,3 +155,6 @@ body {
     font-size: 15px;
     margin-bottom: 10px;
 }
+.add-task input::placeholder {
+    color: #A99BBF;
+}
