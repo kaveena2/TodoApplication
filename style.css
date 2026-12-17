@@ -146,3 +146,12 @@ body {
     margin-bottom: 14px;
     color: #000;
 }
+.add-task input {
+    width: 100%;
+    padding:13px 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
