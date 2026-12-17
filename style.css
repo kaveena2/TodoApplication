@@ -67,3 +67,9 @@ body {
     padding: 18px 11px 12px;
     min-height: 450px;
 }
+.task-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
