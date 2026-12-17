@@ -92,3 +92,20 @@ function updateStatistics() {
     document.getElementById("progress").textContent =
         completed + " of " + total + " done";
 }
+
+<--save task -->
+function saveTasks() {
+
+    localStorage.setItem("myTasks", JSON.stringify(tasks));
+
+    displayTasks();
+}
+
+// Press Enter to add task
+document.getElementById("taskInput").addEventListener("keypress", function(event) {
+
+    if (event.key === "Enter") {
+        addTask();
+    }
+
+});
