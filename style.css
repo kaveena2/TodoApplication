@@ -77,3 +77,11 @@ body {
     font-size: 17px;
     color: #000;
 }
+#progress {
+    background-color: #D8F5E7;
+    color: #159665;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
