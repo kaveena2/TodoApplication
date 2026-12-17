@@ -109,3 +109,6 @@ document.getElementById("taskInput").addEventListener("keypress", function(event
     }
 
 });
+
+
+displayTasks();
