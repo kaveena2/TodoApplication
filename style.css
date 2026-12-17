@@ -41,3 +41,9 @@ body {
     gap: 10px;
     padding: 5px 11px 15px;
 }
+.summary-card {
+    flex: 1;
+    background-color: white;
+    padding: 20px 13px 14px;
+    border-radius: 14px;
+}
