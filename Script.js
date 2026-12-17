@@ -1,6 +1,6 @@
-let tasks =JSON.parse(LocalStorage.getItem(MyTask)) ||[];
+let tasks =JSON.parse(localStorage.getItem("myTasks")) ||[];
 
-<-- add new task -->
+// add new task
 function addTask(){
     let input = document.getElementById("taskInput");
     let taskName = input.value.trim();
@@ -19,7 +19,7 @@ function addTask(){
     input.value = "";
 }
 
-<--display task -->
+// display tasks
 function displayTasks() {
     let taskList = document.getElementById("taskList");
     taskList.innerHTML = "";
@@ -52,7 +52,7 @@ function displayTasks() {
     updateStatistics();
 }
 
-<-- task reason -->
+//task reason
 function toggleTask(id) {
     tasks = tasks.map(function(task) {
         if (task.id === id) {
@@ -63,7 +63,7 @@ function toggleTask(id) {
     saveTasks();
 }
 
-<--Delete task -->
+//Delete task
 function deleteTask(id) {
     tasks = tasks.filter(function(task) {
         return task.id !== id;
@@ -71,7 +71,7 @@ function deleteTask(id) {
     saveTasks();
 }
 
-<--update task-->
+//update task
 
 function updateStatistics() {
 
@@ -93,7 +93,7 @@ function updateStatistics() {
         completed + " of " + total + " done";
 }
 
-<--save task -->
+// save task
 function saveTasks() {
 
     localStorage.setItem("myTasks", JSON.stringify(tasks));
@@ -101,7 +101,7 @@ function saveTasks() {
     displayTasks();
 }
 
-// Press Enter to add task
+//add task
 document.getElementById("taskInput").addEventListener("keypress", function(event) {
 
     if (event.key === "Enter") {
