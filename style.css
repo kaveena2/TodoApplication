@@ -8,3 +8,11 @@ body {
     background-color: #F0EDFA;
     color: #30264A;
 }
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 11px;
+    color: #000;
+    font-size: 18px;
+}
