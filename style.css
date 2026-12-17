@@ -57,3 +57,13 @@ body {
 .summary-card:nth-child(3) h2 {
     color: #F2A13C;
 }
+.summary-card p {
+    color: #796F91;
+    font-size: 13px;
+}
+.tasks-section {
+    background-color: white;
+    border-radius: 0 0 18px 18px;
+    padding: 18px 11px 12px;
+    min-height: 450px;
+}
