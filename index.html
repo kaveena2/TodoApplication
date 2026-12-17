@@ -16,7 +16,6 @@
         <p>Let's make today productive.</p>
     </section>
     <section class="summary">
-
         <div class="summary-card">
             <h2 id="totalTasks">0</h2>
             <p>Total tasks</p>
@@ -29,5 +28,27 @@
             <h2 id="pendingTasks">0</h2>
             <p>Pending</p>
         </div>
+    </section>
+     <section class="tasks-section">
+
+        <div class="task-heading">
+            <h3>Today's Tasks</h3>
+            <span id="progress">0 of 0 done</span>
+        </div>
+         <ul id="taskList"></ul>
+         <div class="add-task">
+
+            <h3>Add a new task</h3>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task here..."
+            >
+
+            <button onclick="addTask()">+ Add Task</button>
+
+        </div>
+    </section> 
 </body>
 </html>
