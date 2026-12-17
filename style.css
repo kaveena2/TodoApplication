@@ -89,3 +89,10 @@ body {
     list-style: none;
     margin-bottom: 20px;
 }
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 2px;
+    font-size: 16px;
+}
