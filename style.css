@@ -104,3 +104,11 @@ body {
     text-decoration: line-through;
     color: #A99BBF;
 }
+.task-check {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #AD9DC2;
+    border-radius: 50%;
+    cursor: pointer;
+    flex-shrink: 0;
+}
