@@ -100,3 +100,7 @@ body {
     flex: 1;
     word-break: break-word;
 }
+.task-item.completed span {
+    text-decoration: line-through;
+    color: #A99BBF;
+}
