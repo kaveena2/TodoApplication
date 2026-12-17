@@ -26,3 +26,9 @@ body {
 .welcome {
     padding: 12px 11px;
 }
+
+.welcome h1 {
+    font-size: 27px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
