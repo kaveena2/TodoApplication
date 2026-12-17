@@ -128,4 +128,11 @@ body {
     border-width: 0 2px 2px 0;
     transform: rotate(45deg);
 }
-
+.delete-btn {
+    background-color: #F2A13C;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
