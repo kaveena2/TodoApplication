@@ -71,3 +71,24 @@ function deleteTask(id) {
     saveTasks();
 }
 
+<--update task-->
+
+function updateStatistics() {
+
+    let total = tasks.length;
+
+    let completed = tasks.filter(function(task) {
+        return task.completed;
+    }).length;
+
+    let pending = total - completed;
+
+    document.getElementById("totalTasks").textContent = total;
+
+    document.getElementById("completedTasks").textContent = completed;
+
+    document.getElementById("pendingTasks").textContent = pending;
+
+    document.getElementById("progress").textContent =
+        completed + " of " + total + " done";
+}
