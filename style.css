@@ -51,4 +51,9 @@ body {
     font-size: 26px;
     color: #7957C8;
     margin-bottom: 20px;
+}.summary-card:nth-child(2) h2 {
+    color: #27A77B;
+}
+.summary-card:nth-child(3) h2 {
+    color: #F2A13C;
 }
