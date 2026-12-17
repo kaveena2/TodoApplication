@@ -61,4 +61,19 @@ function displayTasks() {
 
     updateStatistics();
 }
+function toggleTask(id) {
+
+    tasks = tasks.map(function(task) {
+
+        if (task.id === id) {
+            task.completed = !task.completed;
+        }
+
+        return task;
+
+    });
+
+    saveTasks();
+}
+
 
