@@ -158,3 +158,15 @@ body {
 .add-task input::placeholder {
     color: #A99BBF;
 }
+.add-task button {
+    width: 100%;
+    padding: 13px;
+    border:none;
+    border-radius: 9px;
+    background-color: #df082cf2;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
