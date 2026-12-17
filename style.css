@@ -85,3 +85,7 @@ body {
     font-size: 13px;
     font-weight: bold;
 }
+#taskList {
+    list-style: none;
+    margin-bottom: 20px;
+}
