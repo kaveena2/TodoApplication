@@ -73,3 +73,7 @@ body {
     align-items: center;
     margin-bottom: 20px;
 }
+.task-heading h3 {
+    font-size: 17px;
+    color: #000;
+}
