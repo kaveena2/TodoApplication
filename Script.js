@@ -14,9 +14,51 @@ function addTask(){
         completed: false
     };
     tasks.push(task);
-
     saveTasks();
-
     input.value = "";
+}
+function displayTasks() {
+
+    let taskList = document.getElementById("taskList");
+
+    taskList.innerHTML = "";
+
+    tasks.forEach(function(task) {
+
+        let li = document.createElement("li");
+
+        li.className = "task-item";
+
+        if (task.completed) {
+            li.classList.add("completed");
+        }
+
+        let check = document.createElement("div");
+        check.className = "task-check";
+
+        check.onclick = function() {
+            toggleTask(task.id);
+        };
+
+        let span = document.createElement("span");
+        span.textContent = task.name;
+
+        let deleteBtn = document.createElement("button");
+        deleteBtn.textContent = "×";
+        deleteBtn.className = "delete-btn";
+
+        deleteBtn.onclick = function() {
+            deleteTask(task.id);
+        };
+
+        li.appendChild(check);
+        li.appendChild(span);
+        li.appendChild(deleteBtn);
+
+        taskList.appendChild(li);
+
+    });
+
+    updateStatistics();
 }
 
