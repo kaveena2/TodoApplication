@@ -141,3 +141,8 @@ body {
     padding :13px;
     border-radius: 14px;
 }
+.add-task h3{
+    font-size: 17px;
+    margin-bottom: 14px;
+    color: #000;
+}
