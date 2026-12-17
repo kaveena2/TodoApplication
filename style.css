@@ -170,3 +170,25 @@ body {
     font-size: 15px;
     font-weight: bold;
 }
+.add-task button:hover {
+    background-color: #eb062cf2;
+    
+}
+@media (max-width: 500px) {
+
+    .summary {
+        gap: 7px;
+    }
+
+    .summary-card {
+        padding: 15px 9px;
+    }
+
+    .summary-card h2 {
+        font-size: 22px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+}
